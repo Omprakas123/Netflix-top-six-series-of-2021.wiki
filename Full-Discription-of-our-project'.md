@@ -7,3 +7,19 @@ This is a Netflix top six Series of 2021 , The webpage interface of this list of
 .CSS3
 .JAVASCRIPT
 .REACTJS
+
+### .To run the program in local server use the following command
+
+.open your command prompt 
+***
+.add your react file by using command : cd Your filename,
+***
+.open our NPM by using command : NPM START,
+***
+.write hole code on the vs code editor and run it,
+***
+ you can also open this series without using any command 
+just click on the given link in your Browser 
+
+### screenshoots
+> > 
